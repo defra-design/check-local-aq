@@ -22,7 +22,8 @@
 
 {% set locationName = result.GAZETTEER_ENTRY.NAME1 | default("", true) | trim | safe %}
 {% set parentArea = getParentArea(result) %}
-{% set title = "Air pollution in " ~ locationName ~ (", " ~ parentArea if parentArea else "") %}
+{% set title = "Predicted air pollution levels" %}
+{% set selectedLocation = locationName ~ (", " ~ parentArea if parentArea else "") %}
 {% set servicePage = true %}
 {% set pageHeadingSize = pageHeadingSize or "xl" %}
 
@@ -51,10 +52,10 @@
     <div class="govuk-grid-column-full-until-desktop govuk-grid-column-two-thirds-from-desktop">
 
       <h1 class="govuk-heading-{{ pageHeadingSize }}">
-          {{ title }}  
-          
-      <h2 class="govuk-heading-m">Predicted air pollution levels</h2>
-    
+          {{ title }}</h1>
+
+      <p class="govuk-body"><strong>Selected location:</strong> {{ selectedLocation }}</p>
+
       <!---------- TABBED FORECAST ---------->
 
       <nav class="x-govuk-secondary-navigation" aria-label="Forecast days">

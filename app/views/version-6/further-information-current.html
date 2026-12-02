@@ -1,7 +1,7 @@
 {% extends "layouts/version-6.html" %}
 {% set displayBacklink = true %}
 {% set backlink = {
-  text: "Back to " ~ locationName,
+  text: "Back to predicted air pollution levels",
   href: "/version-6/location?locationName=" + locationName + "&parentArea=" + parentArea
 } %}
 
@@ -25,6 +25,27 @@
     <p class="govuk-body">This is due to higher levels of <a class="govuk-link" href="/{{ version }}/pollutants/ozone">ozone</a>.</p>
 
     <p class="govuk-body"><a class="govuk-link" href="/{{ version }}/where">Search for another location</a></p>
+
+    <div class="govuk-!-padding-bottom-6"></div>
+
+    <hr class="govuk-section-break govuk-section-break--visible govuk-!-margin-bottom-6">
+
+    <h2 class="govuk-heading-m">Health advice for long term exposure</h2>
+
+    {% set longTermAdvice %}
+      <p class="govuk-body govuk-!-margin-bottom-0">Long term exposure to air pollution can increase health risks. Simple steps like choosing less busy transport routes and reducing exposure to fire can help. <a class="govuk-link" href="/{{ version }}/actions?locationName={{ locationName }}&parentArea={{ parentArea }}">Get more advice on actions you can take to reduce your exposure</a>.</p>
+    {% endset %}
+
+    {{ govukInsetText({
+        classes: "govuk-inset-text--5",
+        html: longTermAdvice
+    }) }}
+
+    <div class="govuk-!-padding-bottom-6"></div>
+
+    <hr class="govuk-section-break govuk-section-break--visible govuk-!-margin-bottom-6">
+
+    {% include "/" + folder + "/includes/air-quality-alerts.html" %}
 
     <div class="govuk-!-padding-bottom-6"></div>
 

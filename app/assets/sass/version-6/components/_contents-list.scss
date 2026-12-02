@@ -10,3 +10,7 @@
     color: $govuk-secondary-text-colour;
   }
 }
+
+.app-contents-list__item [aria-current="page"] {
+  font-weight: $govuk-font-weight-bold;
+}

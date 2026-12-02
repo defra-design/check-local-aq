@@ -2,25 +2,14 @@
   {{ govukPagination({
     next: {
       href: "/" + version + "/further-information-current",
-      labelText: "How air pollution levels compare to the UK"
+      labelText: "Long term impacts of air pollution"
     }
   }) }}
 {% elif furtherInfoPage == "current" %}
   {{ govukPagination({
     previous: {
       href: "/" + version + "/further-information",
-      labelText: "Air pollution levels in detail"
-    },
-    next: {
-      href: "/" + version + "/further-information-health",
-      labelText: "Health advice and how to reduce your exposure"
-    }
-  }) }}
-{% elif furtherInfoPage == "health" %}
-  {{ govukPagination({
-    previous: {
-      href: "/" + version + "/further-information-current",
-      labelText: "How air pollution levels compare to the UK"
+      labelText: "Short term impacts of air pollution"
     },
     next: {
       href: "/" + version + "/further-information-council",
@@ -30,8 +19,8 @@
 {% elif furtherInfoPage == "council" %}
   {{ govukPagination({
     previous: {
-      href: "/" + version + "/further-information-health",
-      labelText: "Health advice and how to reduce your exposure"
+      href: "/" + version + "/further-information-current",
+      labelText: "Long term impacts of air pollution"
     }
   }) }}
 {% endif %}

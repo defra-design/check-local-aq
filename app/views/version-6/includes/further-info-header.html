@@ -1,33 +1,27 @@
 {% set furtherInfoHeadings = {
-  pollutants: "Air pollution levels in detail",
-  current: "How air pollution levels compare to the UK",
-  health: "Health advice and how to reduce your exposure",
-  council: "What is being done to reduce air pollution"
+  pollutants: "Understand air pollution: short term impacts",
+  current: "Understand air pollution: long term impacts",
+  council: "Understand air pollution: what is being done to reduce air pollution"
 } %}
 
-<h1 class="govuk-heading-{{ pageHeadingSize }}">{{ furtherInfoHeadings[furtherInfoPage] }}: {{ locationName }}</h1>
+<h1 class="govuk-heading-{{ pageHeadingSize }}">{{ furtherInfoHeadings[furtherInfoPage] }}</h1>
+
+<p class="govuk-body govuk-!-margin-bottom-6"><strong>Selected location:</strong> {{ locationName }}{% if parentArea %}, {{ parentArea }}{% endif %}</p>
 
 <nav class="govuk-!-margin-bottom-8" aria-label="Contents">
   <ul class="govuk-list app-contents-list">
     <li class="app-contents-list__item">
       {% if furtherInfoPage == "pollutants" %}
-        <span aria-current="page">Air pollution levels in detail</span>
+        <span aria-current="page">Short term impacts of air pollution</span>
       {% else %}
-        <a class="govuk-link" href="/{{ version }}/further-information">Air pollution levels in detail</a>
+        <a class="govuk-link" href="/{{ version }}/further-information">Short term impacts of air pollution</a>
       {% endif %}
     </li>
     <li class="app-contents-list__item">
       {% if furtherInfoPage == "current" %}
-        <span aria-current="page">How air pollution levels compare to the UK</span>
+        <span aria-current="page">Long term impacts of air pollution</span>
       {% else %}
-        <a class="govuk-link" href="/{{ version }}/further-information-current">How air pollution levels compare to the UK</a>
-      {% endif %}
-    </li>
-    <li class="app-contents-list__item">
-      {% if furtherInfoPage == "health" %}
-        <span aria-current="page">Health advice and how to reduce your exposure</span>
-      {% else %}
-        <a class="govuk-link" href="/{{ version }}/further-information-health">Health advice and how to reduce your exposure</a>
+        <a class="govuk-link" href="/{{ version }}/further-information-current">Long term impacts of air pollution</a>
       {% endif %}
     </li>
     <li class="app-contents-list__item">
