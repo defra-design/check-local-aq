@@ -12,7 +12,7 @@
     "@x-govuk/govuk-prototype-filters": "2.2.1",
     "axios": "^1.6.0",
     "govuk-frontend": "^5.11.1",
-    "govuk-prototype-kit": "14.0.4",
+    "govuk-prototype-kit": "14.0.5",
     "jquery": "3.7.1",
     "moment": "^2.29.4"
   }
