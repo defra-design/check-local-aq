@@ -3,7 +3,7 @@
 {% set anotherServiceName = "Air quality alerts" %}
 {% set serviceNameSlug = "alerts" %}
 {% set displayBacklink = true %}
-{% set title = "Air quality alert " + alert.stationName + "," + alert.localAuthority %}
+{% set title = "Air pollution alert " + alert.stationName + "," + alert.localAuthority %}
 
 {% block beforeContent %}
 
@@ -27,7 +27,7 @@
   <div class="govuk-grid-column-full-until-desktop govuk-grid-column-two-thirds-from-desktop">
 
     <h1 class="govuk-heading-xl govuk-!-margin-bottom-4">
-      Air quality alert {{ alert.stationName }}, {{ alert.localAuthority }}
+      Air pollution alert {{ alert.stationName }}, {{ alert.localAuthority }}
     </h1>
     <p class="govuk-caption-s">Updated at {{ alert.timeStamp | govukTime }} on {{ alert.date | govukDate }}</p>
   </div>

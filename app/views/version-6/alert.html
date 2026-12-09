@@ -3,7 +3,7 @@
 {% set anotherServiceName = "Air quality alerts" %}
 {% set serviceNameSlug = "alerts" %}
 {% set displayBacklink = true %}
-{% set title = "Air quality alert " + alert.stationName + "," + alert.localAuthority %}
+{% set title = "Air pollution alert " + alert.stationName + "," + alert.localAuthority %}
 
 {% block beforeContent %}
 
@@ -28,7 +28,7 @@
     {% if alert.status == 'expired' %}
 
     <h1 class="govuk-heading-xl govuk-!-margin-bottom-4">
-      There is no longer an air quality alert in this area  
+      There is no longer an air pollution alert in this area  
     </h1>
     <p class="govuk-caption-s">Updated at {{ alert.timeStamp | govukTime }} on {{ alert.date | govukDate }}</p>
     <p>The monitoring area in {{ alert.stationName }}, {{ alert.localAuthority }} is currently measuring low levels of air pollution.</p>
@@ -36,11 +36,11 @@
     {% else %}
 
     <h1 class="govuk-heading-xl govuk-!-margin-bottom-4">
-      Air quality alert {{ alert.stationName }}, {{ alert.localAuthority }}
+      Air pollution alert {{ alert.stationName }}, {{ alert.localAuthority }}
     </h1>
     <p class="govuk-caption-s">Updated at {{ alert.timeStamp | govukTime }} on {{ alert.date | govukDate }}</p>
 
-    <a href="https://get-air-pollution-data-proto-c7a2601e06dd.herokuapp.com/version-17/alerts-map" role="button" class="aq-button-secondary aq-button-secondary--icon govuk-!-margin-top-1 govuk-!-margin-bottom-6">
+    <a href="#" role="button" class="aq-button-secondary aq-button-secondary--icon govuk-!-margin-top-1 govuk-!-margin-bottom-6">
       <span class="aq-button-secondary__icon">
         <svg focusable="false" width="15" height="20" viewBox="0 0 15 20">
           <path d="M15,7.5c0.009,3.778 -4.229,9.665 -7.5,12.5c-3.271,-2.835 -7.509,-8.722 -7.5,-12.5c0,-4.142 3.358,-7.5 7.5,-7.5c4.142,0 7.5,3.358 7.5,7.5Zm-7.5,5.461c3.016,0 5.461,-2.445 5.461,-5.461c0,-3.016 -2.445,-5.461 -5.461,-5.461c-3.016,0 -5.461,2.445 -5.461,5.461c0,3.016 2.445,5.461 5.461,5.461Z" fill="currentColor"></path>

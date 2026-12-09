@@ -68,7 +68,7 @@
       <div class="aq-forecast-panel govuk-!-margin-top-6" id="today">
         <h2 class="govuk-heading-m">Today</h2>
 
-        <p>The DAQI measures the short term health risk of air pollution.</p>
+        <p>The Daily Air Quality Index (DAQI) measures the short term health risk of air pollution.</p>
         <p>The DAQI score for a specific location is based on the highest measured or predicted level out of these 5 pollutants.</p>
 
         <table class="govuk-table govuk-!-margin-bottom-0">
@@ -93,7 +93,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--5">5 (moderate)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--3">3 (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
@@ -107,7 +107,7 @@
       <div class="aq-forecast-panel govuk-!-margin-top-6" id="day2" hidden>
         <h2 class="govuk-heading-m">{{ day2b }}</h2>
 
-        <p>The DAQI measures the short term health risk of air pollution.</p>
+        <p>The Daily Air Quality Index (DAQI) measures the short term health risk of air pollution.</p>
         <p>The DAQI score for a specific location is based on the highest measured or predicted level out of these 5 pollutants.</p>
 
         <table class="govuk-table govuk-!-margin-bottom-0">
@@ -132,7 +132,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--6">6 (moderate)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--3">3 (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
@@ -146,7 +146,7 @@
       <div class="aq-forecast-panel govuk-!-margin-top-6" id="day3" hidden>
         <h2 class="govuk-heading-m">{{ day3b }}</h2>
 
-        <p>The DAQI measures the short term health risk of air pollution.</p>
+        <p>The Daily Air Quality Index (DAQI) measures the short term health risk of air pollution.</p>
         <p>The DAQI score for a specific location is based on the highest measured or predicted level out of these 5 pollutants.</p>
 
         <table class="govuk-table govuk-!-margin-bottom-0">
@@ -185,7 +185,7 @@
       <div class="aq-forecast-panel govuk-!-margin-top-6" id="day4" hidden>
         <h2 class="govuk-heading-m">{{ day4b }}</h2>
 
-        <p>The DAQI measures the short term health risk of air pollution.</p>
+        <p>The Daily Air Quality Index (DAQI) measures the short term health risk of air pollution.</p>
         <p>The DAQI score for a specific location is based on the highest measured or predicted level out of these 5 pollutants.</p>
 
         <table class="govuk-table govuk-!-margin-bottom-0">
@@ -224,7 +224,7 @@
       <div class="aq-forecast-panel govuk-!-margin-top-6" id="day5" hidden>
         <h2 class="govuk-heading-m">{{ day5b }}</h2>
 
-        <p>The DAQI measures the short term health risk of air pollution.</p>
+        <p>The Daily Air Quality Index (DAQI) measures the short term health risk of air pollution.</p>
         <p>The DAQI score for a specific location is based on the highest measured or predicted level out of these 5 pollutants.</p>
 
         <table class="govuk-table govuk-!-margin-bottom-0">
@@ -320,7 +320,15 @@
     <h2 class="govuk-heading-m">Health advice for short term exposure</h2>
 
     {% set shortTermAdvice %}
-      <p class="govuk-body govuk-!-margin-bottom-0">There is no safe level of air pollution. However, for most people, short term exposure to low or moderate air pollution is not an issue. Continue your usual outdoor activities. <a class="govuk-link" href="/{{ version }}/health-effects?locationName={{ locationName }}&parentArea={{ parentArea }}">Check air pollution symptoms and health advice</a>.</p>
+      <p class="govuk-body">There is no safe level of air pollution. However, for most people, short term exposure to low or moderate air pollution is not an issue. Continue your usual outdoor activities.</p>
+      <p class="govuk-body">Short term exposure (over hours or days) can cause a range of health impacts, including:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        {% for symptoms in ["coughing", "eye, nose and throat irritation", "chest tightness and pain", "difficulty breathing", "worsening of asthma symptoms", "worsening of heart-related symptoms, such as heart palpitations", "worsening of chronic obstructive pulmonary disease (COPD) symptoms"] %}
+          <li>{{ symptoms }}</li>
+        {% endfor %}
+      </ul>
+      <p class="govuk-body"><a class="govuk-link" href="/{{ version }}/health-effects?locationName={{ locationName }}&parentArea={{ parentArea }}">Check air pollution symptoms and health advice</a>.</p>
+      <p class="govuk-body govuk-!-margin-bottom-0"><a class="govuk-link" href="/{{ version }}/actions?locationName={{ locationName }}&parentArea={{ parentArea }}">Get advice on actions you can take to reduce your exposure</a>.</p>
     {% endset %}
 
     {{ govukInsetText({
