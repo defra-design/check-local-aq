@@ -23,10 +23,11 @@
 {% set day4b = 3 | addDaysToTodayFull %}
 {% set day5b = 4 | addDaysToTodayFull %}
 
-{% set pm25Daqi = "" | randomIntBetween(1, 3) %}
-{% set pm10Daqi = "" | randomIntBetween(1, 3) %}
-{% set no2Daqi = "" | randomIntBetween(1, 3) %}
-{% set so2Daqi = "" | randomIntBetween(1, 3) %}
+{% set pm25Daqi0 = 2 %}{% set pm10Daqi0 = 2 %}{% set no2Daqi0 = 1 %}{% set so2Daqi0 = 2 %}
+{% set pm25Daqi1 = 1 %}{% set pm10Daqi1 = 1 %}{% set no2Daqi1 = 2 %}{% set so2Daqi1 = 1 %}
+{% set pm25Daqi2 = 2 %}{% set pm10Daqi2 = 2 %}{% set no2Daqi2 = 2 %}{% set so2Daqi2 = 1 %}
+{% set pm25Daqi3 = 1 %}{% set pm10Daqi3 = 1 %}{% set no2Daqi3 = 1 %}{% set so2Daqi3 = 2 %}
+{% set pm25Daqi4 = 2 %}{% set pm10Daqi4 = 2 %}{% set no2Daqi4 = 1 %}{% set so2Daqi4 = 1 %}
 
 {% block pageScripts %}
   <script src="/public/javascripts/toggletips.js"></script>
@@ -81,15 +82,15 @@
           <tbody class="govuk-table__body">
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter2">Fine particulate matter (PM2.5)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi }}">{{ pm25Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi0 }}">{{ pm25Daqi0 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter10">Particulate matter (PM10)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi }}">{{ pm10Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi0 }}">{{ pm10Daqi0 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/nitrogen-dioxide">Nitrogen dioxide (NO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi }}">{{ no2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi0 }}">{{ no2Daqi0 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
@@ -97,7 +98,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi }}">{{ so2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi0 }}">{{ so2Daqi0 }} (low)</strong></td>
             </tr>
           </tbody>
         </table>
@@ -120,15 +121,15 @@
           <tbody class="govuk-table__body">
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter2">Fine particulate matter (PM2.5)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi }}">{{ pm25Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi1 }}">{{ pm25Daqi1 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter10">Particulate matter (PM10)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi }}">{{ pm10Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi1 }}">{{ pm10Daqi1 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/nitrogen-dioxide">Nitrogen dioxide (NO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi }}">{{ no2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi1 }}">{{ no2Daqi1 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
@@ -136,7 +137,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi }}">{{ so2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi1 }}">{{ so2Daqi1 }} (low)</strong></td>
             </tr>
           </tbody>
         </table>
@@ -159,15 +160,15 @@
           <tbody class="govuk-table__body">
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter2">Fine particulate matter (PM2.5)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi }}">{{ pm25Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi2 }}">{{ pm25Daqi2 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter10">Particulate matter (PM10)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi }}">{{ pm10Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi2 }}">{{ pm10Daqi2 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/nitrogen-dioxide">Nitrogen dioxide (NO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi }}">{{ no2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi2 }}">{{ no2Daqi2 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
@@ -175,7 +176,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi }}">{{ so2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi2 }}">{{ so2Daqi2 }} (low)</strong></td>
             </tr>
           </tbody>
         </table>
@@ -198,15 +199,15 @@
           <tbody class="govuk-table__body">
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter2">Fine particulate matter (PM2.5)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi }}">{{ pm25Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi3 }}">{{ pm25Daqi3 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter10">Particulate matter (PM10)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi }}">{{ pm10Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi3 }}">{{ pm10Daqi3 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/nitrogen-dioxide">Nitrogen dioxide (NO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi }}">{{ no2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi3 }}">{{ no2Daqi3 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
@@ -214,7 +215,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi }}">{{ so2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi3 }}">{{ so2Daqi3 }} (low)</strong></td>
             </tr>
           </tbody>
         </table>
@@ -237,15 +238,15 @@
           <tbody class="govuk-table__body">
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter2">Fine particulate matter (PM2.5)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi }}">{{ pm25Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm25Daqi4 }}">{{ pm25Daqi4 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/particulate-matter10">Particulate matter (PM10)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi }}">{{ pm10Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ pm10Daqi4 }}">{{ pm10Daqi4 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/nitrogen-dioxide">Nitrogen dioxide (NO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi }}">{{ no2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ no2Daqi4 }}">{{ no2Daqi4 }} (low)</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/ozone">Ozone (O3)</a></th>
@@ -253,7 +254,7 @@
             </tr>
             <tr class="govuk-table__row">
               <th scope="row" class="govuk-table__header"><a class="govuk-link" href="/{{ version }}/pollutants/sulphur-dioxide">Sulphur dioxide (SO2)</a></th>
-              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi }}">{{ so2Daqi }} (low)</strong></td>
+              <td class="govuk-table__cell govuk-!-text-align-centre"><strong class="daqi-tag daqi-tag--{{ so2Daqi4 }}">{{ so2Daqi4 }} (low)</strong></td>
             </tr>
           </tbody>
         </table>
